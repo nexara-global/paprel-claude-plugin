@@ -10,6 +10,17 @@ Connect Claude to your Paprel company to review financial performance, reconcile
 - **`receivables-follow-up` skill**: ranks overdue invoices and clients to follow up, from AR aging, invoice detail and payments received. Read-only; it sends nothing.
 - **`draft-invoice` skill**: finds the client and items, shows the invoice for your approval, creates it as a draft and checks it stayed a draft. It never sends, posts or records payment.
 
+## What the connector's tools can change
+
+Most tools only read. 24 tools write to the connected Paprel company, always within the signed-in user's Paprel permissions:
+
+- **Create:** draft invoices, draft expenses and unposted draft journals, plus items and clients. Drafts are not sent or posted until you act in Paprel. Creating a client emails that client an invitation to the Paprel client portal. Invoice lines that reference expenses or timesheets reserve them for the invoice.
+- **Bank reconciliation:** import bank lines; reconcile, allocate or exclude lines, which posts to the ledger; undo a reconciliation; restore excluded lines. Match suggestions and settlement previews change nothing.
+- **Statement reconciliation:** start, update, complete, void or delete one, and attach a file.
+- **Bank rules:** create, update, delete, reorder and run rules, or draft one from a matched line; the first rule listing adds the default rules.
+
+No tool sends invoices, makes payments, moves money, or changes users' access or permissions. The only email sent is the client portal invitation. The skills in this plugin ask for your confirmation before any of these changes.
+
 ## What it runs, sends and fetches
 
 The plugin contains no scripts, hooks or local programs. Its only network connection is the Paprel MCP server named above, which Claude calls on your behalf after you sign in. Data you ask about is read from your Paprel company through that server. Changes happen only through Paprel tools you confirm in the conversation.
