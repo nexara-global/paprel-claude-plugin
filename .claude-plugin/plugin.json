@@ -1,7 +1,7 @@
 {
   "name": "paprel",
   "version": "0.1.0",
-  "description": "Review company financials and work through bank reconciliation in your connected Paprel company.",
+  "description": "Review company financials, reconcile bank lines, follow up receivables and prepare draft invoices in your connected Paprel company.",
   "author": {
     "name": "Nexara Global Pte. Ltd.",
     "email": "contact@paprel.com",
@@ -17,5 +17,7 @@
     "bank-reconciliation",
     "invoices"
   ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://paprel.com/privacy",
   "mcpServers": "./.mcp.json"
 }
