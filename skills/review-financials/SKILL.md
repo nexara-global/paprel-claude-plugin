@@ -70,8 +70,6 @@ Do not call every available report. Do not perform broad ledger exploration with
 
 ### 6. Produce the review
 
-Use the connected product or partner brand only when authoritative context supplies it. Otherwise say “your accounting platform” or omit the product name.
-
 Structure the result as:
 
 1. **Financial snapshot** — period, comparison, currency, headline, and overall health.
@@ -96,10 +94,10 @@ Keep facts, derived observations, and recommendations distinguishable. Attribute
 Keep this skill read-only even when the review suggests operational work. Offer a clearly labeled handoff instead of silently changing scope:
 
 - Overdue receivables: offer a receivables review using aging, client balance, invoice, and payment reports.
-- New customer billing: offer a dedicated draft-invoice workflow. Draft creation does not send, post, or record payment.
-- Missing expense: offer a dedicated draft-expense workflow.
-- Required adjustment: offer a dedicated draft-journal workflow. The available journal creation action creates an unposted manual draft; it does not post a journal.
-- Unresolved bank activity: offer banking review or categorization only when supported and separately authorized.
+- New customer billing: offer the draft-invoice workflow. Draft creation does not send, post, or record payment.
+- Missing expense: offer to prepare a draft expense, shown to the user and confirmed before it is created.
+- Required adjustment: offer to prepare a draft journal, shown and confirmed first. The journal creation action creates an unposted manual draft; it does not post a journal.
+- Unresolved bank activity: offer the bank reconciliation workflow.
 
 Do not invoke a write action merely because it appears in `recommended_actions`. Confirm the user's exact intent and use a dedicated guarded workflow.
 

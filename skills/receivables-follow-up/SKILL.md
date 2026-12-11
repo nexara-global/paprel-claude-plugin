@@ -18,8 +18,8 @@ Give the user a prioritized, evidence-backed list of clients and invoices to fol
 
 Call `ar_aging_summary_report` with `date` and `aging_by: due_date`.
 
-- `bucket_current` is not yet due; the other buckets are days past due.
-- Bucket amounts and `total` are in the company's base currency. The `*_ocy` fields are the documents' own currency and are only meaningful when a client's open invoices share one currency.
+- `bucket_current` is not yet due; the other buckets are days past due. An invoice due on the reporting date itself is not overdue.
+- Bucket amounts and `total` are in the company's base currency. The `*_ocy` buckets and `total_fcy` are the documents' own currency and are only meaningful when a client's open invoices and credit notes share one currency.
 - Client names are in `client_labels`.
 
 Report the total open, the total overdue, and the share overdue.
